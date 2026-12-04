@@ -1,1 +1,8 @@
-Video 1 => 02:00
+Video 1 => 02:00 Ok
+
+Video 2 => 00:50 Ok
+- Dynamodb falta o throughput => alterado 24000 Ok
+- SQS liga High throughput para a Fifo Ok
+- Precisa aumentar a cota no API Gateway Ok
+
+Video 3 => 00:50 

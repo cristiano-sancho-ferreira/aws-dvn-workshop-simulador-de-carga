@@ -519,9 +519,10 @@ resource "aws_dynamodb_table" "this" {
   name         = "dvn-workshop-table"
   billing_mode = "PAY_PER_REQUEST"
 
+  # aumentar limit
   warm_throughput {
-    read_units_per_second  = 12000
-    write_units_per_second = 12000
+    read_units_per_second  = 24000
+    write_units_per_second = 24000
   }
 
   hash_key  = "pk"
