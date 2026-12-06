@@ -1,0 +1,47 @@
+https://devops-na-nuvem.memberkit.com.br/
+
+Github
+https://github.com/kenerry-serain/dvn-workshop-nov-26
+
+Diagramas
+https://excalidraw.com/#json=YZO6eKxcdJbEKFtyQkCBw,cLxBIqpEcRbPxtTpx-NHyA
+
+AWS
+
+MCP
+https://docs.aws.amazon.com/cli/v1/userguide/cli-configure-files.html
+https://aws.amazon.com/blogs/aws/the-aws-mcp-server-is-now-generally-available/
+
+CLI STS
+https://docs.aws.amazon.com/cli/v1/userguide/cli-configure-files.html
+
+
+
+Apache JMeter™
+JMeter é uma ferramenta que realiza testes de carga e de estresse em recursos estáticos 
+ou dinâmicos oferecidos por sistemas computacionais. Além disso, é parte do projeto 
+Jakarta, da Apache Software Foundation.
+https://www.youtube.com/watch?v=fLbHcr52xwk
+
+K6
+K6 é uma ferramenta de teste de carga de código aberto desenvolvida pela Grafana Labs. 
+Ele foi projetado para ajudar desenvolvedores e engenheiros a testar o desempenho e a 
+confiabilidade de seus sistemas, principalmente APIs, microsserviços e sites.
+https://www.youtube.com/watch?v=gqvpco8uF6E
+
+API Gateway> O que é API Key? Fazer alguns labs. O que é VTL?
+O que model no API Gateway?
+
+P95 ou P99?
+
+
+claude mcp add-json aws-mcp --scope project \
+'{"command":"uvx","args":["mcp-proxy-for-aws==1.6.0","https://aws-mcp.us-east-1.api.aws/mcp","--metadata","AWS_REGION=us-east-1"]}'
+
+
+
+https://residencia.devopsnanuvem.com/workshop/apresentacao
+
+
+https://lnkd.in/p/dZyAT39T
+
