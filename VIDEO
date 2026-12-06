@@ -1,11 +1,12 @@
 Video 1 => 02:00 Ok
+- Criação da infra Ok
 
 Video 2 => 00:50 Ok
 - Dynamodb falta o throughput => alterado 24000 Ok
 - SQS liga High throughput para a Fifo Ok
 - Precisa aumentar a cota no API Gateway Ok
 
-Video 3 => 00:50 
+Video 3 => Só progapanda!
 
 
 https://devops-na-nuvem.memberkit.com.br/
@@ -15,4 +16,8 @@ https://workshop.devopsnanuvem.com/
 https://www.youtube.com/@KenerrySerain
 
 
+Video 4 Claude => 00:50 mcp do terraform está com erro neste 0 
+- MCP, Skill e Agentes ()
+- Configurando MCP terraform
+- Criando a arquitetura com Terraform usando IA Kiro-cli (vibecode) com as melhores praticas da terraform - https://www.terraform-best-practices.com/
 
