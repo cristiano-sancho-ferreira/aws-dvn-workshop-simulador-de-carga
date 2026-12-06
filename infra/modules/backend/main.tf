@@ -521,8 +521,8 @@ resource "aws_dynamodb_table" "this" {
 
   # aumentar limit
   warm_throughput {
-    read_units_per_second  = 24000
-    write_units_per_second = 24000
+    read_units_per_second  = 20000
+    write_units_per_second = 20000
   }
 
   hash_key  = "pk"
